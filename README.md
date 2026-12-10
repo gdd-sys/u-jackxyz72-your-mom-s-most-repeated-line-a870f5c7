@@ -8,7 +8,7 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-jackxyz72-your-mom-s-m
 
 ## The line
 
-> 回来吃饭！菜都热两遍了，你爸筷子都拿起来三回了！
+> 回来吃饭！菜都热两遍了，你爸筷子都拿起来三回了，再不回就剩盘子底了！
 
 The dinner-table call, heard at every age: the dishes reheated twice, Dad's chopsticks already picked up three times. A concrete recurring moment, in her own words and rhythm — not a generic line about moms being caring.
 
